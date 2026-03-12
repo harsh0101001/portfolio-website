@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harsh Sharma | AI &amp; Machine Learning Engineer</title>
+  <meta
+    name="description"
+    content="Futuristic developer portfolio for Harsh Sharma, an AI and Machine Learning Engineer focused on intelligent systems."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Space+Grotesk:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-bg">
+    <div class="bg-grid"></div>
+    <div class="bg-glow glow-one"></div>
+    <div class="bg-glow glow-two"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  </div>
+
+  <header class="header" id="top">
+    <nav class="navbar container">
+      <a class="brand" href="#hero" aria-label="Harsh Sharma home">
+        <span class="brand-mark">HS</span>
+        <span class="brand-text">Harsh Sharma</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">AI Journey</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero-aurora" aria-hidden="true">
+        <span class="hero-gradient"></span>
+        <span class="hero-gradient hero-gradient-alt"></span>
+        <span class="hero-rings"></span>
+        <span class="aurora aurora-one"></span>
+        <span class="aurora aurora-two"></span>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Future-Focused Developer Portfolio</p>
+          <h1>Harsh Sharma</h1>
+          <p class="hero-role">AI &amp; Machine Learning Engineer</p>
+          <p class="hero-tagline">
+            Computer Science student building intelligent systems, immersive web experiences,
+            and practical AI-driven software for the next generation.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="#contact">Contact Me</a>
+          </div>
+
+          <div class="hero-pills reveal reveal-delay">
+            <span>AI Systems</span>
+            <span>Machine Learning</span>
+            <span>Frontend Engineering</span>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card glass-card">
+              <span class="stat-value">AI</span>
+              <span class="stat-label">Focused Learning</span>
+            </div>
+            <div class="stat-card glass-card">
+              <span class="stat-value">ML</span>
+              <span class="stat-label">Intelligent Systems</span>
+            </div>
+            <div class="stat-card glass-card">
+              <span class="stat-value">Web</span>
+              <span class="stat-label">Creative Engineering</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="profile-orb glass-card">
+            <div class="orb-ring orb-ring-a"></div>
+            <div class="orb-ring orb-ring-b"></div>
+            <div class="orb-core">
+              <span class="core-text">HS</span>
+            </div>
+            <div class="signal-card glass-card">
+              <span class="signal-title">Current Focus</span>
+              <span class="signal-value">AI Systems + ML Exploration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">About</p>
+          <h2>Engineering intelligent software with curiosity and precision.</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card glass-card reveal reveal-left">
+            <p>
+              I'm Harsh Sharma, a BTech CSE student driven by a strong interest in Artificial
+              Intelligence, Machine Learning, and modern software development.
+            </p>
+            <p>
+              My work sits at the intersection of intelligent systems and polished digital
+              experiences, with a focus on building useful, scalable, and thoughtful products.
+            </p>
+          </article>
+
+          <article class="about-card glass-card reveal reveal-right reveal-delay">
+            <div class="about-metrics">
+              <div>
+                <span class="metric-label">Education</span>
+                <strong>BTech CSE Student</strong>
+              </div>
+              <div>
+                <span class="metric-label">Core Interest</span>
+                <strong>AI, ML, Intelligent Software</strong>
+              </div>
+              <div>
+                <span class="metric-label">Mindset</span>
+                <strong>Research-driven, product-oriented</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Skills</p>
+          <h2>Tools and technologies powering my development journey.</h2>
+        </div>
+
+        <div class="skills-columns">
+          <div class="skill-panel glass-card reveal reveal-left">
+            <h3>Programming</h3>
+            <div class="skill-grid">
+              <article class="skill-card reveal">
+                <span class="skill-icon">01</span>
+                <h4>Python</h4>
+                <p>Core language for AI, data workflows, and automation.</p>
+              </article>
+              <article class="skill-card reveal reveal-delay">
+                <span class="skill-icon">02</span>
+                <h4>JavaScript</h4>
+                <p>Interactive frontends and browser-based systems.</p>
+              </article>
+              <article class="skill-card reveal">
+                <span class="skill-icon">03</span>
+                <h4>HTML</h4>
+                <p>Semantic structure for modern web interfaces.</p>
+              </article>
+              <article class="skill-card reveal reveal-delay">
+                <span class="skill-icon">04</span>
+                <h4>CSS</h4>
+                <p>Responsive layouts, visual systems, and motion design.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="skill-panel glass-card reveal reveal-right reveal-delay">
+            <h3>Technologies</h3>
+            <div class="skill-grid">
+              <article class="skill-card reveal">
+                <span class="skill-icon">05</span>
+                <h4>Machine Learning</h4>
+                <p>Model thinking, experimentation, and intelligent solutions.</p>
+              </article>
+              <article class="skill-card reveal reveal-delay">
+                <span class="skill-icon">06</span>
+                <h4>Artificial Intelligence</h4>
+                <p>Systems that learn, reason, and improve interaction.</p>
+              </article>
+              <article class="skill-card reveal">
+                <span class="skill-icon">07</span>
+                <h4>Git &amp; GitHub</h4>
+                <p>Versioned collaboration and clean project workflows.</p>
+              </article>
+              <article class="skill-card reveal reveal-delay">
+                <span class="skill-icon">08</span>
+                <h4>Web Development</h4>
+                <p>Building usable interfaces with strong frontend foundations.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Projects</p>
+          <h2>Selected build focused on immersive browser engineering.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card glass-card reveal">
+            <div class="project-content">
+              <div class="project-topline">
+                <span class="project-badge">Featured Build</span>
+                <span class="project-index">01</span>
+              </div>
+              <h3>Web-Based Operating System</h3>
+              <p>
+                A browser-based operating system simulation with a desktop interface, windowed
+                interactions, and system-inspired UI built using HTML, CSS, and JavaScript.
+              </p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>UI Simulation</span>
+              </div>
+              <ul class="project-highlights">
+                <li>Desktop-style workspace with floating app windows</li>
+                <li>Interactive system UI patterns inspired by modern operating systems</li>
+                <li>Responsive browser implementation with polished visual behavior</li>
+              </ul>
+              <div class="project-actions">
+                <a class="button button-primary" href="https://harsh0101001.github.io/web-operating-system/" target="_blank" rel="noreferrer">Live Demo</a>
+                <a class="button button-secondary" href="https://github.com/harsh0101001/web-operating-system" target="_blank" rel="noreferrer">GitHub Repository</a>
+              </div>
+            </div>
+
+            <div class="project-preview reveal reveal-delay" aria-hidden="true">
+              <div class="preview-window">
+                <div class="preview-bar">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="preview-screen">
+                  <div class="preview-sidebar"></div>
+                  <div class="preview-workspace">
+                    <div class="preview-panel panel-large"></div>
+                    <div class="preview-dock">
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                    </div>
+                    <div class="preview-panel-row">
+                      <div class="preview-panel"></div>
+                      <div class="preview-panel"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">AI Journey</p>
+          <h2>Learning path shaping my direction in intelligent systems.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item glass-card reveal">
+            <span class="timeline-step">01</span>
+            <div>
+              <h3>Learning Python</h3>
+              <p>Started with programming fundamentals and computational problem solving.</p>
+            </div>
+          </article>
+          <article class="timeline-item glass-card reveal reveal-delay">
+            <span class="timeline-step">02</span>
+            <div>
+              <h3>Learning Machine Learning</h3>
+              <p>Moved into data-driven thinking, model concepts, and algorithmic intuition.</p>
+            </div>
+          </article>
+          <article class="timeline-item glass-card reveal">
+            <span class="timeline-step">03</span>
+            <div>
+              <h3>Building AI Projects</h3>
+              <p>Applied knowledge through practical experiments and intelligent software ideas.</p>
+            </div>
+          </article>
+          <article class="timeline-item glass-card reveal reveal-delay">
+            <span class="timeline-step">04</span>
+            <div>
+              <h3>Exploring Deep Learning</h3>
+              <p>Expanding into advanced architectures and more capable AI system design.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Contact</p>
+          <h2>Let's connect around AI, machine learning, and future-facing products.</h2>
+        </div>
+
+        <div class="contact-grid">
+          <article class="contact-panel glass-card reveal">
+            <h3>Contact Details</h3>
+            <div class="contact-list">
+              <a href="mailto:harsh@example.com">harsh@example.com</a>
+              <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub Profile</a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn Profile</a>
+            </div>
+          </article>
+
+          <form class="contact-form glass-card reveal reveal-delay">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea>
+            </div>
+            <button class="button button-primary" type="submit">Send Message</button>
+            <p class="form-note">This demo form shows a confirmation message on submit.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Harsh Sharma • AI &amp; Machine Learning Engineer</p>
+      <div class="footer-links">
+        <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="mailto:harsh@example.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
